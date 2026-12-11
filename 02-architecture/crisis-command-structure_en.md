@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](crisis-command-structure_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](crisis-command-structure_fr.md) | 🇬🇧 English Version
 
 # Crisis Command Structure
 

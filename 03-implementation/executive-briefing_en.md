@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](executive-briefing_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](executive-briefing_fr.md) | 🇬🇧 English Version
 
 # Executive Briefing: Ransomware Incident
 

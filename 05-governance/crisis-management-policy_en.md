@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](crisis-management-policy_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](crisis-management-policy_fr.md) | 🇬🇧 English Version
 
 # Crisis Management Policy
 

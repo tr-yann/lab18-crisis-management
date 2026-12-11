@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](media-communication_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](media-communication_fr.md) | 🇬🇧 English Version
 
 # Media and Public Relations Playbook
 
@@ -14,7 +14,7 @@
 
 **GlobalLogistics Responds to Cybersecurity Incident**
 
-Paris, France – [Date]
+Paris, France  -  [Date]
 
 GlobalLogistics is currently responding to a cybersecurity incident that has affected some of our internal systems. As soon as we detected the unauthorized activity, we immediately activated our security protocols and isolated the affected systems to protect our infrastructure and customer data.
 
