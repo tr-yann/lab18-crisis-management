@@ -14,7 +14,7 @@ A global logistics company suffers a massive ransomware attack. The production s
 ## Repository Structure
 - `01-context/`: The ransomware crisis scenario.
 - `02-architecture/`: The Crisis Command Structure (Gold, Silver, Bronze teams).
-- `03-put in placeation/`: The Executive Briefing template for the Board.
+- `03-implementation/`: The Executive Briefing template for the Board.
 - `04-operations/`: The Media and Communication playbook.
 - `05-governance/`: The overarching Crisis Management Policy.
 
@@ -39,8 +39,9 @@ Une entreprise mondiale de logistique subit une attaque massive par rançongicie
 ## Structure du Répertoire
 - `01-context/` : Le scénario de crise par rançongiciel.
 - `02-architecture/` : La Structure de Commandement de Crise (équipes Gold, Silver, Bronze).
-- `03-put in placeation/` : Le modèle de Briefing Exécutif pour le Conseil.
+- `03-implementation/` : Le modèle de Briefing Exécutif pour le Conseil.
 - `04-operations/` : Le playbook Médias et Communication.
 - `05-governance/` : La Politique globale de Gestion de Crise.
 
 </details>
+
