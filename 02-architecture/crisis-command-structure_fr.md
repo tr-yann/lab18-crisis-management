@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](crisis-command-structure_en.md) | 🇫🇷 Version Française
+﻿[Read in English](crisis-command-structure_en.md) | Version Française
 
 # Structure de Commandement de Crise
 
@@ -27,3 +27,4 @@ Pendant une crise, le CISO ne peut pas tout faire. Si le CISO est occupé à lir
 - **Bronze** rend compte à **Argent** (ex: "L'ERP est toujours chiffré, mais nous avons sauvé la base de données RH").
 - **Argent** traduit cela pour **Or** (ex: "Les opérations sont à l'arrêt, mais nous avons les données pour reconstruire. Nous avons besoin de 12 heures pour restaurer").
 - **Or** communique avec le **Conseil** et la **Presse**.
+

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](crisis-command-structure_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](crisis-command-structure_fr.md) | English Version
 
 # Crisis Command Structure
 
@@ -27,3 +27,4 @@ During a crisis, the CISO cannot do everything. If the CISO is busy reading fire
 - **Bronze** reports to **Silver** (e.g., "The ERP is still encrypted, but we saved the HR database").
 - **Silver** translates this to **Gold** (e.g., "Operations are down, but we have the data to rebuild. We need 12 hours to restore").
 - **Gold** communicates to the **Board** and the **Press**.
+

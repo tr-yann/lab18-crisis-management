@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 18
 
@@ -13,3 +13,4 @@
 ## Risques Résiduels
 - **L'Émotion Humaine :** Les playbooks sont rationnels, mais les humains sont émotionnels. Pendant une crise, les dirigeants peuvent paniquer ou ignorer le playbook. Le CISO doit agir comme la "voix de la raison".
 - **Complexité Juridique :** Les délais de déclaration du RGPD et de NIS2 sont stricts. Un retard dans la revue juridique pourrait faire manquer à l'entreprise le délai de 72 heures. L'équipe juridique doit être intégrée à la réponse aux incidents dès la 1ère heure.
+

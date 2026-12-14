@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](executive-briefing_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](executive-briefing_fr.md) | English Version
 
 # Executive Briefing: Ransomware Incident
 
@@ -32,3 +32,4 @@ At 14:00 today, a ransomware attack encrypted our central ERP system and the war
 1. Approve the activation of the Cyber Insurance policy (contact is being made now).
 2. Approve the legal budget to hire an external forensic firm (Mandiant or CrowdStrike).
 3. Agree to a company-wide email to employees at 18:00 (draft attached).
+

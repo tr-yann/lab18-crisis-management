@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](retrospective_fr.md) | English Version
 
 # Retrospective: Lab 18
 
@@ -13,3 +13,4 @@
 ## Residual Risks
 - **Human Emotion:** Playbooks are rational, but humans are emotional. During a crisis, executives may panic or ignore the playbook. The CISO must act as the "voice of reason."
 - **Legal Complexity:** The GDPR and NIS2 reporting timelines are strict. A delay in legal review could cause the company to miss the 72-hour deadline. The legal team must be integrated into the incident response from Hour 1.
+

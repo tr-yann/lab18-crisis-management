@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](media-communication_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](media-communication_fr.md) | English Version
 
 # Media and Public Relations Playbook
 
@@ -33,3 +33,4 @@ We will provide further updates as soon as verified information becomes availabl
 - Never say: "We have everything under control" (You don't).
 - Never say: "We were hacked by Russia" (Unless the government has publicly attributed it).
 - Never say: "No customer data was stolen" (Unless forensics has 100% confirmed it).
+

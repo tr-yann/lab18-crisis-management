@@ -1,6 +1,6 @@
 ﻿# Lab 18: Crisis Management and Executive Communication
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English Version (Scroll down for French Version)
 
 ## Business Problem
 A global logistics company suffers a massive ransomware attack. The production servers are encrypted, and the attackers have stolen 2TB of customer data. The CEO is panicking, the media is calling, and the regulators (CNIL, ANSSI) are waiting for a report. The CISO must establish a Crisis Command Structure and communicate effectively to the Board, the public, and the authorities.
@@ -21,7 +21,7 @@ A global logistics company suffers a massive ransomware attack. The production s
 ---
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary><b>Cliquez ici pour lire la version française</b></summary>
 
 <br>
 
@@ -44,6 +44,7 @@ Une entreprise mondiale de logistique subit une attaque massive par rançongicie
 - `05-governance/` : La Politique globale de Gestion de Crise.
 
 </details>
+
 
 
 

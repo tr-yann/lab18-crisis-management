@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](executive-briefing_en.md) | 🇫🇷 Version Française
+﻿[Read in English](executive-briefing_en.md) | Version Française
 
 # Briefing Exécutif : Incident Rançongiciel
 
@@ -32,3 +32,4 @@
 1. Approuver l'activation de la police d'Assurance Cyber (le contact est en cours).
 2. Approuver le budget juridique pour engager un cabinet forensique externe (Mandiant ou CrowdStrike).
 3. Accepter un email à l'échelle de l'entreprise aux employés à 18h00 (projet ci-joint).
+

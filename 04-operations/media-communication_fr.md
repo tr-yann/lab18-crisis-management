@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](media-communication_en.md) | 🇫🇷 Version Française
+﻿[Read in English](media-communication_en.md) | Version Française
 
 # Playbook des Médias et des Relations Publiques
 
@@ -33,3 +33,4 @@ Nous fournirons d'autres mises à jour dès que des informations vérifiées ser
 - Ne dites jamais : "Nous avons tout sous contrôle" (Ce n'est pas le cas).
 - Ne dites jamais : "Nous avons été hackés par la Russie" (À moins que le gouvernement ne l'ait publiquement attribué).
 - Ne dites jamais : "Aucune donnée client n'a été volée" (À moins que les forensics ne l'aient confirmé à 100 %).
+

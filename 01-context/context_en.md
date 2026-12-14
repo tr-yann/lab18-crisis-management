@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](context_fr.md) | English Version
 
 # Context: The Ransomware Crisis
 
@@ -22,3 +22,4 @@ Date: Friday, 14:00.
 2. **Executive Briefing:** Provide the CEO with a factual, non-technical update within 2 hours to prevent panic.
 3. **Legal Protection:** Ensure the legal team is involved before any public statement to prevent class-action lawsuits.
 4. **Regulatory Compliance:** File the NIS2 early warning at Hour 24 and the CNIL notification at Hour 72.
+

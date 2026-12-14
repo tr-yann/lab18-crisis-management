@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[Read in English](context_en.md) | Version Française
 
 # Contexte : La Crise du Rançongiciel
 
@@ -22,3 +22,4 @@ Date : Vendredi, 14h00.
 2. **Briefing Exécutif :** Fournir au CEO une mise à jour factuelle et non technique dans les 2 heures pour éviter la panique.
 3. **Protection Juridique :** S'assurer que l'équipe juridique est impliquée avant toute déclaration publique pour éviter les recours collectifs.
 4. **Conformité Réglementaire :** Déposer l'alerte précoce NIS2 à l'Heure 24 et la notification CNIL à l'Heure 72.
+

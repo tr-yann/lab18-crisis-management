@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](crisis-management-policy_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](crisis-management-policy_fr.md) | English Version
 
 # Crisis Management Policy
 
@@ -23,3 +23,4 @@ This policy applies to any incident classified as a "Major Cyber Crisis" (e.g., 
 ## 5. Training and Exercises
 - **Annual Exercise:** The company must conduct at least one tabletop exercise per year simulating a major cyber crisis involving the C-Suite.
 - **Crisis Binders:** A physical crisis binder containing offline contact lists, emergency procedures, and this policy must be maintained in the CEO's office and the CISO's office.
+

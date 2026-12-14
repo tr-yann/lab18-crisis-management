@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](crisis-management-policy_en.md) | 🇫🇷 Version Française
+﻿[Read in English](crisis-management-policy_en.md) | Version Française
 
 # Politique de Gestion de Crise
 
@@ -23,3 +23,4 @@ Cette politique s'applique à tout incident classé comme une "Crise Cyber Majeu
 ## 5. Formation et Exercices
 - **Exercice Annuel :** L'entreprise doit mener au moins un exercice sur table par an simulant une crise cyber majeure impliquant le C-Suite.
 - **Classeurs de Crise :** Un classeur de crise physique contenant les listes de contacts hors ligne, les procédures d'urgence et cette politique doit être conservé dans le bureau du CEO et celui du CISO.
+
