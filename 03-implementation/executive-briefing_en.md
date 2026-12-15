@@ -13,7 +13,7 @@ At 14:00 today, a ransomware attack encrypted our central ERP system and the war
 ## 2. Our Current Status
 - **Containment:** The attack is contained. We have isolated the infected servers from the rest of the network.
 - **Operations:** 15 warehouses are currently halted. We cannot ship products.
-- **Data:** We have secure, offline backups. We are testing the restore process now.
+- **Data:** Offline backups are available. Their integrity and isolation are being verified before restoration; backup availability is not yet proof of recoverability.
 
 ## 3. What We Are Doing (The 24-Hour Plan)
 - **Technical (Silver Team):** Restoring the ERP from backups. Estimated time: 12 hours. 
@@ -22,11 +22,11 @@ At 14:00 today, a ransomware attack encrypted our central ERP system and the war
 
 ## 4. The Ransom Demand
 - The attackers are demanding €5 million. 
-- **Recommendation:** We do not negotiate. Paying the ransom funds criminal activity and does not guarantee data deletion. We have backups and cyber insurance.
+- **Recommendation:** The default position is not to pay. No payment or negotiation commitment should be made before consultation with legal counsel, law enforcement, the insurer and relevant authorities, including sanctions screening. Payment does not guarantee recovery or deletion of stolen data. The existence of backups does not remove the need to assess extortion and data-exposure risks.
 
 ## 5. Regulatory Deadlines
 - **NIS2:** We must send an early warning to ANSSI by tomorrow at 14:00 (24-hour mark).
-- **GDPR:** If we confirm data theft, we must notify the CNIL by Monday at 14:00 (72-hour mark).
+- **GDPR:** If a personal data breach is likely to result in a risk to individuals, notify the CNIL without undue delay and, where feasible, within 72 hours after becoming aware of the breach. A confirmed public disclosure or proof of exfiltration is not a prerequisite; provide information in phases if the investigation is incomplete.
 
 ## 6. Decisions Required from the CEO
 1. Approve the activation of the Cyber Insurance policy (contact is being made now).
