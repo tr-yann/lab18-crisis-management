@@ -11,3 +11,11 @@ Close with an after-action report: objective, expected/observed performance, gap
 Les injects doivent tester l'indisponibilité de la messagerie, le vol d'une session dirigeant, un ordre de paiement frauduleux, la compromission d'un fournisseur, l'exposition de données et l'intégrité des sauvegardes. Consigner décisions, horodatages, communications, enjeux de sécurité et juridiques, preuves et escalades. Tester les canaux alternatifs, modes manuels, restaurations isolées et validations avant reconnexion.
 
 Clore par un retour d'expérience : objectifs, résultats attendus et observés, écarts, causes, responsables, échéances et contre-test. Un exercice sur table ne prouve pas une capacité technique de restauration.
+
+## Continuity and exercise evidence | EN / FR
+
+### English
+For each critical activity record BIA owner, maximum tolerable disruption, RTO, RPO, minimum service level, dependencies, manual workaround and recovery authority. Distinguish tabletop decisions from technical restoration evidence. Record exercise injects, timestamps, decision log, communication outcomes, gaps, action owners, deadlines and retest results.
+
+### Français
+Pour chaque activité critique, consigner le responsable BIA, la durée maximale d'interruption tolérable, RTO, RPO, niveau minimal de service, dépendances, mode manuel et autorité de reprise. Distinguer les décisions d'exercice sur table des preuves de restauration technique. Consigner injects, horodatages, décisions, résultats de communication, écarts, responsables, échéances et contre-tests.
