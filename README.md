@@ -11,6 +11,11 @@ A global logistics company suffers a massive ransomware attack. The production s
 - **Media & Public Relations:** A template for the official press release.
 - **Regulatory Communication:** Aligning the crisis response with NIS2 (24h/72h) and GDPR (72h) notification deadlines.
 
+## Third party incident escalation / Escalade des incidents fournisseurs
+
+- [Third party crisis escalation (EN)](04-operations/third-party-crisis-escalation_en.md)
+- [Escalade de crise liée à un incident fournisseur (FR)](04-operations/escalade-crise-tiers_fr.md)
+
 ## Repository Structure
 - `01-context/`: The ransomware crisis scenario.
 - `02-architecture/`: The Crisis Command Structure (Gold, Silver, Bronze teams).
@@ -45,6 +50,6 @@ Une entreprise mondiale de logistique subit une attaque massive par rançongicie
 
 </details>
 
+## AI-enabled threat and resilience assurance / Assurance des menaces et de la résilience
 
-
-
+- [AI-enabled threat and resilience assurance (EN/FR)](docs/AI_ENABLED_THREAT_RESILIENCE_EN_FR.md)
