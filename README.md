@@ -50,6 +50,6 @@ Une entreprise mondiale de logistique subit une attaque massive par rançongicie
 
 </details>
 
+## AI-enabled threat and resilience assurance / Assurance des menaces et de la résilience
 
-
-
+- [AI-enabled threat and resilience assurance (EN/FR)](docs/AI_ENABLED_THREAT_RESILIENCE_EN_FR.md)
