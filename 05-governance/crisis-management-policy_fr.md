@@ -1,26 +1,30 @@
-﻿[Read in English](crisis-management-policy_en.md) | Version Française
+[Read in English](crisis-management-policy_en.md) | Version Française
 
-# Politique de Gestion de Crise
+# Politique de gestion de crise
 
 ## 1. Objectif
-Cette politique établit le cadre de gestion des crises de cybersécurité chez GlobalLogistics. Elle définit les rôles, les responsabilités et les protocoles de communication pour assurer une réponse rapide et coordonnée.
+Cette politique établit le cadre de gestion des crises de cybersécurité chez GlobalLogistics. Elle définit l'autorité, les responsabilités, les droits de décision et les protocoles de communication nécessaires à une réponse coordonnée.
 
 ## 2. Périmètre
-Cette politique s'applique à tout incident classé comme une "Crise Cyber Majeure" (ex: rançongiciel, violation massive de données, attaque parrainée par un État).
+Cette politique s'applique aux incidents répondant aux critères documentés de crise majeure de l'organisation, notamment les rançongiciels, les violations importantes de données personnelles, les interruptions prolongées de service et les incidents affectant la sécurité physique ou les opérations critiques. L'applicabilité des obligations de déclaration réglementaire doit être évaluée séparément pour chaque entité juridique et juridiction.
 
-## 3. Principes Clés
-- **La Sécurité des Personnes d'Abord :** Si un incident menace la sécurité physique des employés ou du public, la sécurité doit prioriser la sécurité sur la préservation des données.
-- **Point de Contact Unique :** Toutes les communications internes et externes doivent être approuvées par le Directeur de la Communication et le Conseiller Juridique.
-- **Aucun Paiement de Rançon :** La politique de GlobalLogistics est de ne pas payer de rançons. Cette décision doit être ratifiée par le Conseil en cas d'incident.
+## 3. Principes clés
+- **Priorité à la sécurité des personnes :** lorsqu'un incident menace la sécurité physique des salariés, prestataires ou du public, protéger les personnes et maintenir des conditions de fonctionnement sûres avant de préserver les données ou de rétablir le service.
+- **Autorité de communication claire :** les communications internes et externes sont coordonnées par le directeur de la communication avec le conseil juridique, le responsable de l'incident et les responsables métier concernés. Les communications urgentes relatives à la sécurité ne doivent pas être retardées par les circuits d'approbation habituels.
+- **Rançongiciel et extorsion :** la position par défaut est de ne pas payer. Toute exception proposée exige une évaluation documentée par le Juridique, les forces de l'ordre, l'assureur et les autorités compétentes, y compris une vérification des sanctions, ainsi que l'approbation du décideur exécutif ou du Conseil habilité. Le paiement ne garantit ni la récupération des systèmes ni la suppression des données volées.
+- **Preuves et responsabilité :** préserver les preuves, consigner les décisions et tenir un journal d'incident horodaté.
 
-## 4. Rôles et Responsabilités
-- **Conseil d'Administration :** Approuve la stratégie de crise, libère les fonds d'urgence et accepte le risque résiduel.
-- **CEO :** Agit comme le visage public de l'entreprise pendant la crise.
-- **CISO :** Dirige la réponse opérationnelle (Équipe Argent) et conseille le Conseil sur les risques techniques.
-- **Conseiller Juridique :** Conseille sur les obligations réglementaires (RGPD, NIS2) et les responsabilités potentielles.
-- **Directeur de la Communication :** Gère les médias, les relations publiques et les communications internes des employés.
+## 4. Rôles et responsabilités
+- **Conseil d'administration :** assure la supervision stratégique, approuve les décisions majeures de crise et accepte les risques métier résiduels dans les limites de ses pouvoirs.
+- **CEO :** dirige la coordination exécutive et représente l'entreprise conformément au plan de communication.
+- **RSSI :** dirige la réponse technique et conseille la direction sur les risques de sécurité et de rétablissement.
+- **Conseil juridique / DPO :** conseille sur les obligations juridiques, les impacts sur la vie privée, les déclarations réglementaires et l'information des personnes concernées.
+- **Directeur de la communication :** coordonne les médias, les relations publiques et les communications aux salariés.
+- **Responsables métier et opérations :** définissent les priorités de rétablissement sûres et valident la remise en service.
 
-## 5. Formation et Exercices
-- **Exercice Annuel :** L'entreprise doit mener au moins un exercice sur table par an simulant une crise cyber majeure impliquant le C-Suite.
-- **Classeurs de Crise :** Un classeur de crise physique contenant les listes de contacts hors ligne, les procédures d'urgence et cette politique doit être conservé dans le bureau du CEO et celui du CISO.
+## 5. Évaluation réglementaire
+Évaluer séparément le RGPD, NIS2 et tout régime sectoriel. Ne pas présumer que l'ANSSI est le destinataire de toute déclaration NIS2 ni que DORA s'applique au seul motif que des systèmes financiers sont affectés. Consigner l'entité juridique, la juridiction applicable, l'horodatage du fait générateur, l'autorité compétente et la décision de déclaration.
 
+## 6. Formation et exercices
+- **Exercice annuel :** organiser au moins un exercice sur table par an évaluant la prise de décision exécutive, la continuité opérationnelle, l'escalade juridique et les communications.
+- **Classeurs de crise :** maintenir à jour les listes de contacts hors ligne, les procédures d'urgence, les contacts des autorités et cette politique dans des lieux accessibles et sécurisés.
