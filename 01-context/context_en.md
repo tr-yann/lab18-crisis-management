@@ -1,25 +1,26 @@
-﻿[Lire en Français](context_fr.md) | English Version
+[Lire en Français](context_fr.md) | English Version
 
 # Context: The Ransomware Crisis
 
-## The Scenario
-Date: Friday, 14:00.
-"GlobalLogistics" has just been hit by a sophisticated ransomware attack. The attackers (LockBit affiliate) have encrypted the core ERP system and the warehouse management system. They claim to have stolen 2TB of customer PII and employee HR files. They are demanding €5 million in Bitcoin.
+## Scenario (Fictional)
+**Time:** Friday, 14:00.  
+"GlobalLogistics" is a fictional international logistics group. A ransomware incident has disrupted its ERP and warehouse-management services. The attackers claim to have exfiltrated customer and employee information and demand a ransom. These claims must be treated as unverified until supported by forensic evidence.
 
-## The Chaos
-1. **Operations:** 15 warehouses across Europe are halted. Forklifts are stopped. Trucks cannot be dispatched.
-2. **Legal:** The attackers posted a sample of 10,000 customer records on the Dark Web to prove they have the data.
-3. **Media:** A journalist from a major financial newspaper has called the press office asking for a comment.
-4. **Regulators:** The ANSSI (NIS2) and the CNIL (GDPR) must be notified.
+## Crisis Situation
+1. **Operations:** Several warehouses are unable to process normal dispatch activity. The organisation must prioritise personnel safety, manual workarounds and service restoration.
+2. **Data protection:** The incident team must determine whether personal data was accessed or exfiltrated, what evidence supports that conclusion and when the controller became aware of a personal data breach.
+3. **Media:** A journalist has contacted the press office. Any response must be factual, coordinated and protect affected individuals.
+4. **Regulatory assessment:** The organisation must determine whether it is within NIS2 scope and whether the incident meets the applicable reporting threshold. DORA applies only if the affected entity is itself a financial entity within DORA's scope; impact on financial systems alone does not trigger DORA reporting.
 
-## Regulatory and Compliance Constraints
-- **GDPR Article 33:** Breach notification to the CNIL within 72 hours. (The clock is ticking: 14:00 Friday to 14:00 Monday).
-- **NIS2 Article 23:** Early warning to ANSSI within 24 hours, incident notification within 72 hours.
-- **DORA:** If the financial systems are impacted, the ACPR must be notified.
+## Regulatory and Compliance Context
+- **GDPR Article 33:** Where a personal data breach is likely to result in a risk to individuals, notify the competent supervisory authority without undue delay and, where feasible, within 72 hours after becoming aware. Article 34 may require communication to affected individuals where the breach is likely to result in a high risk.
+- **NIS2 Article 23:** Where the entity and incident fall within scope, the reporting sequence includes an early warning within 24 hours, an incident notification within 72 hours and a final report within one month, subject to the applicable national implementation and competent-authority procedures.
+- **DORA:** Include only if a DORA-covered financial entity is actually involved and the incident meets the relevant DORA classification and reporting criteria.
 
 ## Success Criteria
-1. **Command Structure:** Establish a clear Crisis Management Team (CMT) with defined roles. Stop the CEO from calling the hackers directly.
-2. **Executive Briefing:** Provide the CEO with a factual, non-technical update within 2 hours to prevent panic.
-3. **Legal Protection:** Ensure the legal team is involved before any public statement to prevent class-action lawsuits.
-4. **Regulatory Compliance:** File the NIS2 early warning at Hour 24 and the CNIL notification at Hour 72.
+1. **Command Structure:** Establish a crisis management team with clear authority, deputies, decision rights and escalation routes.
+2. **Executive Briefing:** Provide a factual, non-technical situation report within the agreed crisis cadence, separating confirmed facts from unverified claims.
+3. **Legal and Communications Coordination:** Involve Legal, the DPO, operations, security and communications before external statements or regulatory submissions.
+4. **Regulatory Compliance:** Record scope decisions, awareness timestamps, classification rationale, deadlines, submissions and acknowledgements for each applicable regime.
 
+This is a training scenario, not an attribution to a real threat group or a substitute for jurisdiction-specific legal advice.
