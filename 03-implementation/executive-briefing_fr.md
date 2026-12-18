@@ -15,7 +15,7 @@
 ## 2. État actuel
 - **Confinement :** les systèmes affectés ont été isolés du reste du réseau. L'étendue de la compromission fait encore l'objet d'une investigation.
 - **Opérations :** l'activité d'expédition des entrepôts est perturbée. Les procédures de continuité et les solutions manuelles sûres sont en cours d'évaluation.
-- **Données :** des sauvegardes hors ligne sont disponibles. Leur intégrité, leur isolement et leur capacité de restauration doivent être validés avant toute remise en service.
+- **Données :** des sauvegardes hors ligne sont disponibles ; leur disponibilité ne prouve pas encore qu'elles sont récupérables. Leur intégrité et leur isolement doivent être validés avant toute restauration.
 
 ## 3. Actions immédiates
 - **Technique (réponse à incident) :** préserver les preuves, déterminer l'étendue de la compromission, valider les sauvegardes et préparer un plan de reprise contrôlé.
@@ -27,7 +27,7 @@ Les attaquants exigent une rançon. La position par défaut est de ne pas payer.
 
 ## 5. Évaluation réglementaire
 - **NIS2 :** confirmer d'abord si l'entité juridique et l'activité affectées relèvent du champ de NIS2 et si l'événement atteint le seuil d'incident significatif. Le cas échéant, l'alerte précoce doit être transmise sans retard injustifié et dans les 24 heures suivant la prise de connaissance de l'incident significatif par l'entité. Le destinataire est le CSIRT ou l'autorité compétente désignée par la transposition nationale applicable ; ne pas présumer que l'ANSSI est le bon circuit sans l'avoir confirmé.
-- **RGPD :** si la violation de données personnelles est susceptible d'engendrer un risque pour les personnes, notifier l'autorité de contrôle compétente sans retard injustifié et, si possible, dans les 72 heures suivant la prise de connaissance par le responsable du traitement. La CNIL n'est destinataire que si elle est l'autorité compétente pour ce traitement. Une notification par étapes est possible lorsque les informations sont incomplètes.
+- **RGPD :** si la violation de données personnelles est susceptible d'engendrer un risque pour les personnes, notifier l'autorité de contrôle compétente sans retard injustifié et, si possible, dans les 72 heures suivant la prise de connaissance par le responsable du traitement. La CNIL n'est destinataire que si elle est l'autorité compétente pour ce traitement. Une notification par étapes est possible lorsque les informations sont incomplètes ; une divulgation publique ou une preuve d'exfiltration n'est pas un préalable à l'évaluation ni à la décision de notification.
 - **DORA :** le seul fait que des systèmes financiers soient affectés ne déclenche pas DORA. L'inclure uniquement si une entité financière relevant de DORA est elle-même concernée et si l'incident répond aux critères de classification et de déclaration applicables.
 
 ## 6. Décisions requises
