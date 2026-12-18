@@ -7,13 +7,13 @@
 English Version (Scroll down for French Version)
 
 ## Business Problem
-A global logistics company suffers a massive ransomware attack. The production servers are encrypted, and the attackers have stolen 2TB of customer data. The CEO is panicking, the media is calling, and the regulators (CNIL, ANSSI) are waiting for a report. The CISO must establish a Crisis Command Structure and communicate effectively to the Board, the public, and the authorities.
+A fictional global logistics company experiences a ransomware incident affecting production services. The attackers claim to have exfiltrated customer data; this claim, the volume and the affected population remain unverified. The CISO must establish a Crisis Command Structure and coordinate factual communication with the Board, employees, customers and competent authorities where notification is required.
 
 ## Key Features
 - **Crisis Command Structure:** A clear RACI matrix for the C-Suite during a crisis (Who talks to the media? Who talks to the lawyers? Who talks to the hackers?).
 - **Executive Briefing:** A template for the CISO to brief the CEO and the Board in the first 4 hours.
 - **Media & Public Relations:** A template for the official press release.
-- **Regulatory Communication:** Aligning the crisis response with NIS2 (24h/72h) and GDPR (72h) notification deadlines.
+- **Regulatory Communication:** Assessing NIS2, GDPR and any sector-specific reporting duties separately, with applicability, legal triggers and competent recipients confirmed for the affected entity.
 
 ## Third party incident escalation / Escalade des incidents fournisseurs
 
@@ -38,13 +38,13 @@ A global logistics company suffers a massive ransomware attack. The production s
 # Lab 18 : Gestion de Crise et Communication Exécutive
 
 ## Le Problème Métier
-Une entreprise mondiale de logistique subit une attaque massive par rançongiciel. Les serveurs de production sont chiffrés et les attaquants ont volé 2 To de données clients. Le CEO panique, les médias appellent et les régulateurs (CNIL, ANSSI) attendent un rapport. Le CISO doit établir une structure de commandement de crise et communiquer efficacement avec le Conseil, le public et les autorités.
+Une entreprise mondiale de logistique fictive subit un incident de rançongiciel affectant ses services de production. Les attaquants prétendent avoir exfiltré des données clients ; cette affirmation, le volume et la population concernée restent à vérifier. Le RSSI doit établir une structure de commandement de crise et coordonner une communication factuelle avec le Conseil, les salariés, les clients et les autorités compétentes lorsque leur notification est requise.
 
 ## Fonctionnalités Clés
 - **Structure de Commandement de Crise :** Une matrice RACI claire pour le C-Suite pendant une crise (Qui parle aux médias ? Qui parle aux avocats ? Qui parle aux hackers ?).
 - **Briefing Exécutif :** Un modèle pour que le CISO briefe le CEO et le Conseil dans les 4 premières heures.
 - **Médias et Relations Publiques :** Un modèle pour le communiqué de presse officiel.
-- **Communication Réglementaire :** Alignement de la réponse à la crise sur les délais de notification NIS2 (24h/72h) et RGPD (72h).
+- **Communication Réglementaire :** Évaluation distincte des obligations de déclaration NIS2, RGPD et sectorielles, après confirmation de l'applicabilité, des faits générateurs juridiques et des destinataires compétents pour l'entité concernée.
 
 ## Structure du Répertoire
 - `01-context/` : Le scénario de crise par rançongiciel.
