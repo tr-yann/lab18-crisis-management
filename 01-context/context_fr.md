@@ -1,25 +1,26 @@
-﻿[Read in English](context_en.md) | Version Française
+[Read in English](context_en.md) | Version Française
 
-# Contexte : La Crise du Rançongiciel
+# Contexte : La crise du rançongiciel
 
-## Le Scénario
-Date : Vendredi, 14h00.
-"GlobalLogistics" vient d'être frappé par une attaque sophistiquée par rançongiciel. Les attaquants (affilié LockBit) ont chiffré le système ERP central et le système de gestion des entrepôts. Ils prétendent avoir volé 2 To de données personnelles clients et de dossiers RH employés. Ils exigent 5 millions d'euros en Bitcoin.
+## Scénario fictif
+**Heure :** vendredi, 14 h 00.  
+« GlobalLogistics » est un groupe logistique international fictif. Un incident de rançongiciel a perturbé son ERP et ses services de gestion des entrepôts. Les attaquants prétendent avoir exfiltré des informations sur les clients et les salariés et exigent une rançon. Ces affirmations doivent être considérées comme non vérifiées tant qu'elles ne sont pas étayées par des preuves forensiques.
 
-## Le Chaos
-1. **Opérations :** 15 entrepôts à travers l'Europe sont à l'arrêt. Les chariots élévateurs sont immobilisés. Les camions ne peuvent pas être expédiés.
-2. **Juridique :** Les attaquants ont publié un échantillon de 10 000 dossiers clients sur le Dark Web pour prouver qu'ils détiennent les données.
-3. **Médias :** Un journaliste d'un grand journal financier a appelé le service de presse pour demander un commentaire.
-4. **Régulateurs :** L'ANSSI (NIS2) et la CNIL (RGPD) doivent être notifiés.
+## Situation de crise
+1. **Opérations :** plusieurs entrepôts ne peuvent plus traiter normalement les expéditions. L'organisation doit donner la priorité à la sécurité des personnes, aux procédures manuelles de continuité et au rétablissement des services.
+2. **Protection des données :** l'équipe de crise doit déterminer si des données personnelles ont été consultées ou exfiltrées, quelles preuves étayent cette conclusion et à quelle date le responsable du traitement a pris connaissance d'une violation de données personnelles.
+3. **Médias :** un journaliste a contacté le service de presse. Toute réponse doit être factuelle, coordonnée et respectueuse des personnes concernées.
+4. **Évaluation réglementaire :** l'organisation doit déterminer si elle entre dans le champ de NIS2 et si l'incident atteint le seuil de déclaration applicable. DORA ne s'applique que si l'entité concernée est elle-même une entité financière relevant de son champ ; le seul fait que des systèmes financiers soient affectés ne déclenche pas une déclaration DORA.
 
-## Contraintes Réglementaires et de Conformité
-- **RGPD Article 33 :** Notification de violation à la CNIL dans les 72 heures. (Le compte à rebours tourne : Vendredi 14h00 à Lundi 14h00).
-- **NIS2 Article 23 :** Alerte précoce à l'ANSSI dans les 24 heures, notification d'incident dans les 72 heures.
-- **DORA :** Si les systèmes financiers sont impactés, l'ACPR doit être notifiée.
+## Contexte réglementaire et conformité
+- **RGPD, article 33 :** lorsqu'une violation de données personnelles est susceptible d'engendrer un risque pour les personnes, notifier l'autorité de contrôle compétente sans retard injustifié et, si possible, dans les 72 heures après en avoir pris connaissance. L'article 34 peut imposer d'informer les personnes concernées lorsque la violation est susceptible d'engendrer un risque élevé.
+- **NIS2, article 23 :** lorsque l'entité et l'incident entrent dans le champ d'application, la séquence de déclaration comprend une alerte précoce sous 24 heures, une notification d'incident sous 72 heures et un rapport final sous un mois, sous réserve de la transposition nationale et des procédures de l'autorité compétente.
+- **DORA :** à inclure uniquement si une entité financière relevant effectivement de DORA est concernée et si l'incident répond aux critères de classification et de déclaration applicables.
 
-## Critères de Succès
-1. **Structure de Commandement :** Établir une Cellule de Crise claire avec des rôles définis. Empêcher le CEO d'appeler les hackers directement.
-2. **Briefing Exécutif :** Fournir au CEO une mise à jour factuelle et non technique dans les 2 heures pour éviter la panique.
-3. **Protection Juridique :** S'assurer que l'équipe juridique est impliquée avant toute déclaration publique pour éviter les recours collectifs.
-4. **Conformité Réglementaire :** Déposer l'alerte précoce NIS2 à l'Heure 24 et la notification CNIL à l'Heure 72.
+## Critères de réussite
+1. **Structure de commandement :** établir une cellule de crise dotée d'une autorité claire, de suppléants, de droits de décision et de circuits d'escalade définis.
+2. **Briefing exécutif :** fournir un point de situation factuel et non technique selon la cadence de crise convenue, en distinguant les faits confirmés des affirmations non vérifiées.
+3. **Coordination juridique et communication :** associer les équipes Juridique, DPO, opérations, sécurité et communication avant toute déclaration externe ou transmission réglementaire.
+4. **Conformité réglementaire :** consigner les décisions de périmètre, les horodatages de prise de connaissance, les motifs de classification, les délais, les déclarations et les accusés de réception pour chaque régime applicable.
 
+Il s'agit d'un scénario de formation, et non d'une attribution à un groupe de menace réel ni d'un substitut à un conseil juridique adapté à chaque juridiction.
