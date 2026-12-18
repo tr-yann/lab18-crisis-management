@@ -15,7 +15,7 @@ At 14:00 in the scenario, ransomware disrupted the central ERP and warehouse-man
 ## 2. Current Status
 - **Containment:** Affected systems have been isolated from the wider network. The scope of compromise is still under investigation.
 - **Operations:** Warehouse dispatch activity is disrupted. Business continuity procedures and safe manual workarounds are being assessed.
-- **Data:** Offline backups are available. Their integrity, isolation and recoverability must be validated before restoration.
+- **Data:** Offline backups are available; availability is not yet proof of recoverability. Their integrity and isolation must be validated before restoration.
 
 ## 3. Immediate Actions
 - **Technical (Incident Response):** Preserve evidence, scope the compromise, validate backups and prepare a controlled recovery plan.
@@ -27,7 +27,7 @@ The attackers are demanding a ransom. The default position is not to pay. No pay
 
 ## 5. Regulatory Assessment
 - **NIS2:** First confirm whether the affected legal entity and activity fall within NIS2 scope and whether the event meets the significant-incident threshold. If applicable, the early warning is due without undue delay and within 24 hours after the entity becomes aware of the significant incident. The recipient is the CSIRT or competent authority designated under the applicable national implementation; do not assume ANSSI is the correct route without confirming it.
-- **GDPR:** If the personal data breach is likely to result in a risk to individuals, notify the competent supervisory authority without undue delay and, where feasible, within 72 hours after controller awareness. CNIL is the recipient only if it is the competent authority for this processing. A phased notification is possible where information is incomplete.
+- **GDPR:** If the personal data breach is likely to result in a risk to individuals, notify the competent supervisory authority without undue delay and, where feasible, within 72 hours after controller awareness. CNIL is the recipient only if it is the competent authority for this processing. A phased notification is possible where information is incomplete; public disclosure or proof of exfiltration is not a prerequisite for making the assessment or notification decision.
 - **DORA:** Not triggered merely because financial systems are affected. Include DORA only if a DORA-covered financial entity is itself involved and the incident meets the applicable classification and reporting criteria.
 
 ## 6. Decisions Required
