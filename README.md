@@ -1,5 +1,9 @@
 ﻿# Lab 18: Crisis Management and Executive Communication
 
+[English](#english-version) | [Français](#french-version)
+
+<a id="english-version"></a>
+
 English Version (Scroll down for French Version)
 
 ## Business Problem
@@ -30,6 +34,7 @@ A global logistics company suffers a massive ransomware attack. The production s
 
 <br>
 
+<a id="french-version"></a>
 # Lab 18 : Gestion de Crise et Communication Exécutive
 
 ## Le Problème Métier
