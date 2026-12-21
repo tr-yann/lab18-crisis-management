@@ -3,7 +3,7 @@
 # Retour d'Expérience : Lab 18
 
 ## Ce qui a bien fonctionné
-- **Structure Or-Argent-Bronze :** Cette structure militaire est le moyen le plus efficace de gérer une crise. Elle empêche le CISO de s'enliser dans les détails techniques et maintient le CEO concentré sur la stratégie et la communication.
+- **Structure Or-Argent-Bronze :** Ce modèle de gestion d’incident peut clarifier la coordination stratégique, tactique et opérationnelle lorsqu’il est adapté à l’organisation. Il n’est pas universellement optimal ; les rôles, voies d’escalade et autorités de commandement doivent tenir compte de l’incident, du secteur, des obligations juridiques et des dispositifs d’urgence existants.
 - **Le Briefing Exécutif :** Le modèle de briefing de 2 heures est un outil puissant. Il force le CISO à séparer les faits techniques de la spéculation, fournissant au CEO exactement ce dont il a besoin pour prendre des décisions.
 
 ## Ce que je ferais différemment

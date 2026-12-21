@@ -3,7 +3,7 @@
 # Retrospective: Lab 18
 
 ## What Worked Well
-- **Gold-Silver-Bronze Structure:** This military structure is the most effective way to handle a crisis. It prevents the CISO from getting bogged down in technical details and keeps the CEO focused on strategy and communication.
+- **Gold-Silver-Bronze structure:** This incident-management model can clarify strategic, tactical and operational coordination when adapted to the organisation. It is not universally optimal; roles, escalation paths and command authority must reflect the incident, sector, legal duties and existing emergency arrangements.
 - **The Executive Briefing:** The 2-hour briefing template is a powerful tool. It forces the CISO to separate technical facts from speculation, providing the CEO with exactly what they need to make decisions.
 
 ## What I Would Do Differently
