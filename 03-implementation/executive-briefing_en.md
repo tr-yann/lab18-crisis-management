@@ -19,7 +19,7 @@ At 14:00 in the scenario, ransomware disrupted the central ERP and warehouse-man
 
 ## 3. Immediate Actions
 - **Technical (Incident Response):** Preserve evidence, scope the compromise, validate backups and prepare a controlled recovery plan.
-- **Legal and Privacy:** Determine whether personal data was accessed or exfiltrated, establish the controller-awareness timestamp and assess GDPR Articles 33–34.
+- **Legal and Privacy:** Determine whether personal data was accessed or exfiltrated, establish the controller-awareness timestamp and assess GDPR Articles 33-34.
 - **Communications:** Prepare a factual holding statement. Do not speculate about attribution, data volumes or recovery times.
 
 ## 4. Extortion Demand
