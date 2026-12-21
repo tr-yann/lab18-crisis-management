@@ -5,19 +5,19 @@
 ## 1. Modèle de commandement
 Utiliser une structure Or-Argent-Bronze afin de séparer les décisions stratégiques, la coordination tactique et l'exécution opérationnelle. Cette structure doit être adaptée à la taille de l'organisation, à la gravité de l'incident et aux ressources disponibles.
 
-## 2. Équipe Or — Orientation stratégique
+## 2. Équipe Or - Orientation stratégique
 **Rôle :** définir les priorités métier, approuver les décisions majeures et superviser les conséquences juridiques, réglementaires, financières et réputationnelles.
 - **Membres :** CEO ou dirigeant délégué, COO, CFO, directeur juridique, directeur de la communication et dirigeant métier concerné. Le RSSI et le DPO conseillent l'équipe Or selon les besoins ; le DPO conserve l'indépendance requise par sa fonction.
 - **Cadence :** définir la fréquence des réunions selon la gravité de l'incident et les besoins de décision ; maintenir un circuit d'escalade urgent entre les réunions.
 - **Décisions :** approuver les priorités de rétablissement, les ressources d'urgence, l'acceptation des risques et les communications externes. Toute décision relative à une rançon suit l'évaluation juridique, policière, assurantielle et des sanctions prévue par la politique.
 
-## 3. Équipe Argent — Coordination tactique
+## 3. Équipe Argent - Coordination tactique
 **Rôle :** coordonner la réponse à l'incident, prioriser les travaux, maintenir une situation opérationnelle consolidée et informer l'équipe Or.
 - **Membres :** responsable de l'incident, RSSI ou responsable sécurité délégué, responsable des opérations IT/OT, responsable de la continuité d'activité, correspondant juridique/vie privée et responsables fournisseurs concernés.
 - **Cadence :** coordination opérationnelle continue pendant un incident majeur actif.
 - **Responsabilités :** diriger le confinement et l'investigation, coordonner un rétablissement sûr, tenir les journaux de décision et de preuves, et préparer les évaluations et déclarations réglementaires avec Juridique/Conformité/DPO.
 
-## 4. Équipe Bronze — Exécution opérationnelle
+## 4. Équipe Bronze - Exécution opérationnelle
 **Rôle :** réaliser les tâches techniques et de rétablissement métier sous la direction de l'équipe Argent.
 - **Membres :** analystes SOC, administrateurs systèmes et réseaux, spécialistes cloud/terminaux, enquêteurs forensiques et personnels opérationnels métier.
 - **Cadence :** couverture par équipes adaptée à la gravité de l'incident et aux besoins opérationnels.
