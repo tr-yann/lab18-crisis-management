@@ -63,3 +63,8 @@ Une entreprise mondiale de logistique fictive subit un incident de rançongiciel
 ## Governance and assurance work product / Livrable de gouvernance et d'assurance
 
 - [crisis governance and executive decision log (EN/FR)](05-governance/crisis-governance-and-executive-decision-log_en_fr.md)
+
+
+## Tabletop exercise / Exercice sur table
+
+- [Cyber crisis tabletop exercise (EN/FR)](03-implementation/tabletop-exercise_en_fr.md)
