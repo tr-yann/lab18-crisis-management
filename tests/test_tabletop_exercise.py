@@ -14,11 +14,11 @@ def test_tabletop_pack_covers_all_injects_in_both_languages():
 def test_tabletop_pack_requires_evidence_owned_decisions_and_recovery_gates():
     document = (ROOT / "03-implementation/tabletop-exercise_en_fr.md").read_text(encoding="utf-8")
     for term in (
-        "Decision owner",
+        "action owner",
         "decision and rationale",
         "Recovery acceptance gates",
         "residual risk",
-        "Responsable de décision",
+        "responsable et échéance",
         "Décision et justification",
         "Conditions d'acceptation du rétablissement",
         "risque résiduel",
