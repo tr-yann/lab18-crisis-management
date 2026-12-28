@@ -1,4 +1,4 @@
-﻿# Lab 18: Crisis Management and Executive Communication
+# Lab 18: Crisis Management and Executive Communication
 
 [English](#english-version) | [Français](#french-version)
 
@@ -17,12 +17,12 @@ A fictional global logistics company experiences a ransomware incident affecting
 
 ## Third party incident escalation / Escalade des incidents fournisseurs
 
-- [Third party crisis escalation (EN)](04-operations/third-party-crisis-escalation_en.md)
-- [Escalade de crise liée à un incident fournisseur (FR)](04-operations/third-party-crisis-escalation_fr.md)
+- [Third party crisis escalation (EN)](04-operations/third-party-crisis-escalation.en.md)
+- [Escalade de crise liée à un incident fournisseur (FR)](04-operations/third-party-crisis-escalation.fr.md)
 
 ## Advanced implementation / Implémentation avancée
 
-- [Crisis decision-log and recovery-gate assurance (EN/FR)](05-governance/crisis-decision-log-assurance_en_fr.md)
+- [Crisis decision-log and recovery-gate assurance (EN/FR)](05-governance/crisis-decision-log-assurance.en-fr.md)
 - Deterministic record validator and automated tests: `03-implementation/crisis_assurance.py`, `tests/test_crisis_assurance.py`.
 
 ## Repository Structure
@@ -62,14 +62,14 @@ Une entreprise mondiale de logistique fictive subit un incident de rançongiciel
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE.en-fr.md)
 
 
 ## Governance and assurance work product / Livrable de gouvernance et d'assurance
 
-- [crisis governance and executive decision log (EN/FR)](05-governance/crisis-governance-and-executive-decision-log_en_fr.md)
+- [crisis governance and executive decision log (EN/FR)](05-governance/crisis-governance-and-executive-decision-log.en-fr.md)
 
 
 ## Tabletop exercise / Exercice sur table
 
-- [Cyber crisis tabletop exercise (EN/FR)](03-implementation/tabletop-exercise_en_fr.md)
+- [Cyber crisis tabletop exercise (EN/FR)](03-implementation/tabletop-exercise.en-fr.md)

@@ -1,4 +1,4 @@
-﻿[Lire en Français](media-communication_fr.md) | English Version
+[Lire en Français](media-communication.fr.md) | English Version
 
 # Media and Public Relations Playbook
 

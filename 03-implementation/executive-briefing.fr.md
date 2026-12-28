@@ -1,4 +1,4 @@
-[Read in English](executive-briefing_en.md) | Version Française
+[Read in English](executive-briefing.en.md) | Version Française
 
 # Briefing exécutif : incident de rançongiciel (illustratif)
 
