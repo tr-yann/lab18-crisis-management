@@ -37,13 +37,15 @@ def assess_exercise_record(record: dict[str, Any]) -> dict[str, Any]:
     if not isinstance(record, dict):
         raise ValueError("record must be an object.")
     status = record.get("exercise_status")
-    if status not in {"DESIGN_ONLY", "CONDUCTED"}:
+    if not isinstance(status, str) or status not in {"DESIGN_ONLY", "CONDUCTED"}:
         raise ValueError("exercise_status must be DESIGN_ONLY or CONDUCTED.")
     gaps: list[str] = []
     decisions = record.get("decisions", [])
     if not isinstance(decisions, list):
         raise ValueError("decisions must be a list.")
     decision_ids: set[str] = set()
+    if status == "CONDUCTED" and not decisions:
+        gaps.append("NO_DECISION_RECORDS")
     for index, decision in enumerate(decisions):
         prefix = f"decisions[{index}]"
         if not isinstance(decision, dict):
@@ -61,7 +63,11 @@ def assess_exercise_record(record: dict[str, Any]) -> dict[str, Any]:
             if field == "evidence_references":
                 valid = isinstance(value, list) and bool(value) and all(isinstance(item, str) and item.strip() for item in value)
             elif field == "uncertainties":
-                valid = isinstance(value, list)
+                valid = isinstance(value, list) and all(isinstance(item, str) for item in value)
+            elif field == "deadline":
+                valid = _valid_timestamp(value)
+            elif field == "approval_status":
+                valid = isinstance(value, str) and value in {"APPROVED", "PENDING", "REJECTED"}
             else:
                 valid = isinstance(value, str) and bool(value.strip())
             if not valid:
@@ -101,7 +107,7 @@ def assess_exercise_record(record: dict[str, Any]) -> dict[str, Any]:
             gaps.append(f"RECOVERY_GATE_MISSING:{gate}")
             failed_or_unproven.append(gate)
             continue
-        if item.get("status") not in {"PASS", "FAIL", "NOT_TESTED"}:
+        if not isinstance(item.get("status"), str) or item.get("status") not in {"PASS", "FAIL", "NOT_TESTED"}:
             gaps.append(f"RECOVERY_GATE_INVALID_STATUS:{gate}")
             failed_or_unproven.append(gate)
         elif item["status"] == "PASS":
