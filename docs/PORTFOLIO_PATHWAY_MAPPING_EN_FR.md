@@ -1,4 +1,4 @@
-# lab18-crisis-management — Dual-door pathway application / Application aux parcours des deux portes
+# lab18-crisis-management - Dual-door pathway application / Application aux parcours des deux portes
 
 **Identity / Identité:** A and B co-primary.
 
@@ -12,7 +12,7 @@ Cyber and enterprise crisis governance, scenario design, decision logs, communic
 |---|---|---|
 | EMP | **Primary** | Crisis leadership case: command structure, decision rights, escalation, executive communication, recovery governance and improvement. |
 | CONSULT | **Primary** | Crisis-readiness assessment and tabletop design: objectives, injects, facilitator pack, observer criteria, decision log and after-action plan. |
-| PHD | **Primary** | Non-AI research direction on organisational resilience, crisis decision-making, institutional coordination and recovery governance. |
+| PHD | **Primary** | Non-automated decision systems research direction on organisational resilience, crisis decision-making, institutional coordination and recovery governance. |
 | INST | **Primary** | Multi-stakeholder crisis coordination, public-private response, cross-border communication and institutional continuity. |
 | ENTERPRISE | **Primary** | Business continuity, geopolitical disruption, acquisition integration, value protection and post-incident improvement. |
 
