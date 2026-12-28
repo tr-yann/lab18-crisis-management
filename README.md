@@ -18,7 +18,7 @@ A fictional global logistics company experiences a ransomware incident affecting
 ## Third party incident escalation / Escalade des incidents fournisseurs
 
 - [Third party crisis escalation (EN)](04-operations/third-party-crisis-escalation_en.md)
-- [Escalade de crise liée à un incident fournisseur (FR)](04-operations/escalade-crise-tiers_fr.md)
+- [Escalade de crise liée à un incident fournisseur (FR)](04-operations/third-party-crisis-escalation_fr.md)
 
 ## Advanced implementation / Implémentation avancée
 
