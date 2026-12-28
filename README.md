@@ -20,6 +20,11 @@ A fictional global logistics company experiences a ransomware incident affecting
 - [Third party crisis escalation (EN)](04-operations/third-party-crisis-escalation_en.md)
 - [Escalade de crise liée à un incident fournisseur (FR)](04-operations/escalade-crise-tiers_fr.md)
 
+## Advanced implementation / Implémentation avancée
+
+- [Crisis decision-log and recovery-gate assurance (EN/FR)](05-governance/crisis-decision-log-assurance_en_fr.md)
+- Deterministic record validator and automated tests: `03-implementation/crisis_assurance.py`, `tests/test_crisis_assurance.py`.
+
 ## Repository Structure
 - `01-context/`: The ransomware crisis scenario.
 - `02-architecture/`: The Crisis Command Structure (Gold, Silver, Bronze teams).
