@@ -1,28 +1,33 @@
-# Portfolio Pathway Mapping / Cartographie des parcours
+# lab18-crisis-management — Dual-door pathway application / Application aux parcours des deux portes
 
-**Status / Statut:** Planned portfolio enhancement. This maps intended applications; it does not claim all deliverables are complete or validated. / Amélioration prévue. Ce document décrit les usages visés et ne prétend pas que tous les livrables sont achevés ou validés.
+**Identity / Identité:** A and B co-primary.
 
-## Identity / Identité
-- **Primary door / Porte principale:** A/B
-- **Scope / Périmètre:** Cyber and enterprise crisis governance, scenario exercises, decision logs, communications, recovery objectives, lessons learned and improvement tracking.
+## Scope / Périmètre
+
+Cyber and enterprise crisis governance, scenario design, decision logs, communications, recovery objectives, stakeholder coordination and lessons learned.
 
 ## Five pathways / Cinq parcours
-- **Employment / Emploi:** crisis, resilience and business continuity leadership
-- **Entrepreneurship and consulting / Entrepreneuriat et conseil:** tabletop design and readiness assessment
-- **Doctoral research / Recherche doctorale:** organisational resilience and crisis governance
-- **Institutional and international / Institutionnel et international:** multi-stakeholder crisis coordination
-- **Investment and enterprise development / Investissement et développement d'entreprise:** continuity, geopolitical disruption and post-incident improvement.
 
-## Expected evidence / Preuves attendues
-- Executive case study with problem, scope, approach, decisions, evidence and limitations / Étude de cas exécutive avec problème, périmètre, démarche, décisions, preuves et limites.
-- Reproducible implementation or documented analytical method / Mise en œuvre reproductible ou méthode d'analyse documentée.
-- Validation record distinguishing tests, simulation, live-context validation and independent review / Relevé distinguant tests, simulation, validation en contexte et revue indépendante.
-- Consulting scope, assumptions, exclusions, client inputs and deliverables where relevant / Périmètre conseil, hypothèses, exclusions, contributions du client et livrables.
-- Research note only where question, sources, methodology and ethics are defensible / Note de recherche uniquement si question, sources, méthode et éthique sont défendables.
+| Pathway | Status | Subject-specific evidence and intended output |
+|---|---|---|
+| EMP | **Primary** | Crisis leadership case: command structure, decision rights, escalation, executive communication, recovery governance and improvement. |
+| CONSULT | **Primary** | Crisis-readiness assessment and tabletop design: objectives, injects, facilitator pack, observer criteria, decision log and after-action plan. |
+| PHD | **Primary** | Non-AI research direction on organisational resilience, crisis decision-making, institutional coordination and recovery governance. |
+| INST | **Primary** | Multi-stakeholder crisis coordination, public-private response, cross-border communication and institutional continuity. |
+| ENTERPRISE | **Primary** | Business continuity, geopolitical disruption, acquisition integration, value protection and post-incident improvement. |
 
-## Boundaries / Limites
-Clearly distinguish designed scenarios from exercises actually conducted and independently evaluated.
+## Implemented or documented evidence / Preuves implémentées ou documentées
 
-Do not present portfolio artefacts as prior client delivery, production deployment, certification, academic credit or completed empirical research unless evidenced. Label synthetic data, simulations and desk research. / Ne pas présenter les artefacts comme des missions client, déploiements en production, certifications, crédits académiques ou recherches empiriques achevées sans preuves. Identifier les données synthétiques, simulations et recherches documentaires.
+Bilingual crisis scenarios, six injects, decision and evidence gates, recovery criteria and tests that validate exercise-pack completeness.
 
-See the [Dual-Track Professional Portfolio Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) for shared standards and completion gates.
+## Assurance boundaries / Limites d'assurance
+
+The scenario is designed, not an exercise conducted with participants. No response performance, recovery time or real organisational outcome is claimed until an exercise is run and evaluated.
+
+Portfolio artefacts are not prior client engagements, production deployments, certifications, academic credits or completed empirical research unless separately evidenced. Synthetic fixtures, simulations and desk research must remain labelled.
+
+Les artefacts du portfolio ne constituent pas des missions client antérieures, des déploiements en production, des certifications, des crédits académiques ou des recherches empiriques achevées sans preuves distinctes. Les fixtures synthétiques, simulations et recherches documentaires doivent rester identifiées.
+
+## Governing matrix / Matrice de référence
+
+See the [Dual-Door Portfolio Pathway Matrix](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) and [Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md).
