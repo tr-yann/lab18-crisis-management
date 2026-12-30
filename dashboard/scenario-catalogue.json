@@ -1,0 +1,142 @@
+[
+  {
+    "id": "C01",
+    "title": "Identity and access compromise",
+    "title_fr": "Compromission des identités et des accès",
+    "priority": "Identify affected identities, sessions, privilege changes and dependent services.",
+    "priority_fr": "Identifier identités, sessions, changements de privilèges et services dépendants."
+  },
+  {
+    "id": "C02",
+    "title": "Malware and ransomware",
+    "title_fr": "Logiciel malveillant et rançongiciel",
+    "priority": "Protect essential services, preserve evidence and verify backup integrity.",
+    "priority_fr": "Protéger les services essentiels, préserver les preuves et vérifier les sauvegardes."
+  },
+  {
+    "id": "C03",
+    "title": "Phishing and social engineering",
+    "title_fr": "Hameçonnage et ingénierie sociale",
+    "priority": "Preserve messages and assess account, device and payment exposure.",
+    "priority_fr": "Préserver les messages et évaluer l'exposition des comptes, équipements et paiements."
+  },
+  {
+    "id": "C04",
+    "title": "Network intrusion",
+    "title_fr": "Intrusion réseau",
+    "priority": "Map affected zones, preserve telemetry and validate segmentation.",
+    "priority_fr": "Cartographier les zones touchées, préserver la télémétrie et valider la segmentation."
+  },
+  {
+    "id": "C05",
+    "title": "Application and API compromise",
+    "title_fr": "Compromission applicative et API",
+    "priority": "Identify affected functions and data, preserve records and validate fixes.",
+    "priority_fr": "Identifier fonctions et données touchées, préserver les traces et valider les corrections."
+  },
+  {
+    "id": "C06",
+    "title": "Cloud security incident",
+    "title_fr": "Incident de sécurité cloud",
+    "priority": "Establish tenant scope, preserve audit trails and review identity changes.",
+    "priority_fr": "Déterminer le périmètre du tenant, préserver les audits et examiner les changements d'identité."
+  },
+  {
+    "id": "C07",
+    "title": "Endpoint compromise",
+    "title_fr": "Compromission de terminal",
+    "priority": "Identify device scope, preserve forensic material and coordinate rebuild.",
+    "priority_fr": "Identifier les équipements, préserver les éléments forensiques et coordonner la reconstruction."
+  },
+  {
+    "id": "C08",
+    "title": "Data breach and exfiltration",
+    "title_fr": "Violation de données et exfiltration",
+    "priority": "Establish data classes, access evidence, populations and jurisdictions.",
+    "priority_fr": "Établir les catégories de données, preuves d'accès, populations et juridictions."
+  },
+  {
+    "id": "C09",
+    "title": "Denial of service",
+    "title_fr": "Déni de service",
+    "priority": "Establish service impact and coordinate safe mitigation.",
+    "priority_fr": "Établir l'impact sur les services et coordonner une mitigation sûre."
+  },
+  {
+    "id": "C10",
+    "title": "Insider threat",
+    "title_fr": "Menace interne",
+    "priority": "Preserve records with legal and HR coordination and protect continuity.",
+    "priority_fr": "Préserver les traces avec coordination juridique et RH et protéger la continuité."
+  },
+  {
+    "id": "C11",
+    "title": "Supply chain compromise",
+    "title_fr": "Compromission de la chaîne fournisseurs",
+    "priority": "Identify supplier access and downstream services; verify facts.",
+    "priority_fr": "Identifier les accès fournisseur et services aval ; vérifier les faits."
+  },
+  {
+    "id": "C12",
+    "title": "Vulnerability exploitation",
+    "title_fr": "Exploitation de vulnérabilité",
+    "priority": "Distinguish exposure from confirmed exploitation and validate remediation.",
+    "priority_fr": "Distinguer exposition et exploitation confirmée et valider la remédiation."
+  },
+  {
+    "id": "C13",
+    "title": "Cryptography and PKI incident",
+    "title_fr": "Incident cryptographique et PKI",
+    "priority": "Identify trust material and coordinate revocation and replacement.",
+    "priority_fr": "Identifier les éléments de confiance et coordonner révocation et remplacement."
+  },
+  {
+    "id": "C14",
+    "title": "Business email and financial fraud",
+    "title_fr": "Fraude par messagerie et fraude financière",
+    "priority": "Contact counterparties through verified channels and preserve transaction records.",
+    "priority_fr": "Contacter les contreparties par des canaux vérifiés et préserver les traces."
+  },
+  {
+    "id": "C15",
+    "title": "Mobile and remote access compromise",
+    "title_fr": "Compromission mobile et accès distant",
+    "priority": "Identify devices, sessions and remote access dependencies.",
+    "priority_fr": "Identifier les équipements, sessions et dépendances d'accès distant."
+  },
+  {
+    "id": "C16",
+    "title": "OT, ICS and IoT incident",
+    "title_fr": "Incident OT, ICS et IoT",
+    "priority": "Prioritise process safety and coordinate with authorised site leads.",
+    "priority_fr": "Prioriser la sûreté du procédé et coordonner avec les responsables du site."
+  },
+  {
+    "id": "C17",
+    "title": "Physical and cyber-physical incident",
+    "title_fr": "Incident physique et cyberphysique",
+    "priority": "Account for people, coordinate site response and preserve evidence.",
+    "priority_fr": "Vérifier la sécurité des personnes, coordonner la réponse du site et préserver les preuves."
+  },
+  {
+    "id": "C18",
+    "title": "Monitoring and detection failure",
+    "title_fr": "Défaillance de surveillance et de détection",
+    "priority": "Establish visibility gaps, alternate monitoring and remaining evidence.",
+    "priority_fr": "Déterminer les lacunes de visibilité, la surveillance alternative et les preuves restantes."
+  },
+  {
+    "id": "C19",
+    "title": "Backup, recovery and continuity failure",
+    "title_fr": "Défaillance de sauvegarde, reprise et continuité",
+    "priority": "Verify trusted restore points and activate safe continuity arrangements.",
+    "priority_fr": "Vérifier les points de restauration fiables et activer la continuité."
+  },
+  {
+    "id": "C20",
+    "title": "Multi-domain and cascading incident",
+    "title_fr": "Incident multi-domaines et en cascade",
+    "priority": "Establish integrated command, map dependencies and consolidate impact.",
+    "priority_fr": "Établir un commandement intégré, cartographier les dépendances et consolider l'impact."
+  }
+]
