@@ -39,5 +39,5 @@ def test_new_documents_use_ascii_hyphens():
 def test_scenario_specific_playbooks_cover_all_twenty_categories():
     for lang in ("en", "fr"):
         content = (ROOT / "docs" / f"SCENARIO_SPECIFIC_RESPONSE_PLAYBOOKS.{lang}.md").read_text(encoding="utf-8")
-        assert re.findall(r"\\| C(\\d{2}) ", content) == [f"{n:02d}" for n in range(1, 21)]
+        assert re.findall(r"\| C(\d{2}) ", content) == [f"{n:02d}" for n in range(1, 21)]
         assert "Recovery" in content or "Reprise" in content
