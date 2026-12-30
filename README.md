@@ -30,7 +30,7 @@ A fictional global logistics company experiences a ransomware incident affecting
 - `02-architecture/`: The Crisis Command Structure (Gold, Silver, Bronze teams).
 - `03-implementation/`: The Executive Briefing template for the Board.
 - `04-operations/`: The Media and Communication playbook.
-- `05-governance/`: The overarching Crisis Management Policy.
+- `05-governance/`: The overarching Crisis Management Policy.\n- `07-templates/`: Situation reports, decision records, corrective actions, monitoring and after-action review templates.
 
 ---
 
@@ -56,7 +56,7 @@ Une entreprise mondiale de logistique fictive subit un incident de rançongiciel
 - `02-architecture/` : La Structure de Commandement de Crise (équipes Gold, Silver, Bronze).
 - `03-implementation/` : Le modèle de Briefing Exécutif pour le Conseil.
 - `04-operations/` : Le playbook Médias et Communication.
-- `05-governance/` : La Politique globale de Gestion de Crise.
+- `05-governance/` : La Politique globale de Gestion de Crise.\n- `07-templates/` : Modèles de rapports de situation, fiches de décision, actions correctives, surveillance et retour d'expérience.
 
 </details>
 
