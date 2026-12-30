@@ -73,3 +73,17 @@ Une entreprise mondiale de logistique fictive subit un incident de rançongiciel
 ## Tabletop exercise / Exercice sur table
 
 - [Cyber crisis tabletop exercise (EN/FR)](03-implementation/tabletop-exercise.en-fr.md)
+
+
+## Crisis leadership development / Développement du commandement de crise
+
+- [Crisis leadership capability pathway (EN)](docs/CRISIS_LEADERSHIP_CAPABILITY_PATHWAY.en.md)
+- [Parcours de commandement de crise (FR)](docs/CRISIS_LEADERSHIP_CAPABILITY_PATHWAY.fr.md)
+- [Situation report template (EN)](07-templates/SITUATION_REPORT_TEMPLATE.en.md)
+- [Modèle de rapport de situation (FR)](07-templates/SITUATION_REPORT_TEMPLATE.fr.md)
+- [Crisis decision record template (EN)](07-templates/DECISION_RECORD_TEMPLATE.en.md)
+- [Modèle de fiche de décision de crise (FR)](07-templates/DECISION_RECORD_TEMPLATE.fr.md)
+- [Corrective action and monitoring register (EN)](07-templates/CORRECTIVE_ACTION_AND_MONITORING_TEMPLATE.en.md)
+- [Registre des actions correctives et de la surveillance continue (FR)](07-templates/CORRECTIVE_ACTION_AND_MONITORING_TEMPLATE.fr.md)
+- [After-action review template (EN)](07-templates/AFTER_ACTION_REVIEW_TEMPLATE.en.md)
+- [Modèle de retour d'expérience (FR)](07-templates/AFTER_ACTION_REVIEW_TEMPLATE.fr.md)
